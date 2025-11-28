@@ -1,0 +1,193 @@
+.programsPage {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.heroSection {
+  background: blueviolet;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.heroSection h1 {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.heroSection p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.programsSection {
+  padding: 4rem 2rem;
+  background-color: var(--color-neutral-bg);
+}
+
+.programsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.programCard {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-top: 4px solid var(--color-accent);
+}
+
+.programCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.programIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.programCard h3 {
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--color-neutral-dark);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.detailsList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detailsList li {
+  color: var(--color-neutral-dark);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.bullet {
+  color: black;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.ctaSection {
+  padding: 4rem 2rem;
+  background: floralwhite;
+  color: black;
+  text-align: center;
+}
+
+.ctaSection h2 {
+  font-size: 2.2rem;
+  color: black;
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  font-size: 1.1rem;
+  color: black;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 0.85rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: none;
+  text-decoration: none;
+}
+
+.primaryBtn {
+  background-color: cyan;
+  color: black;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  background-color: rosybrown;
+}
+
+.secondaryBtn {
+  background-color: rosybrown;
+  color: black;
+  border: 2px solid white;
+}
+
+.secondaryBtn:hover {
+  background-color: cyan;
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .heroSection h1 {
+    font-size: 2rem;
+  }
+
+  .programsSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .programsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .ctaSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .ctaSection h2 {
+    font-size: 1.8rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,231 @@
+.donatePage {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.heroSection {
+  background: blueviolet;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.heroSection h1 {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.heroSection p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.donateSection {
+  padding: 4rem 2rem;
+  background-color: floralwhite;
+}
+
+.donateGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.whyDonate h2,
+.donateForm h2 {
+  font-size: 1.8rem;
+  color: black;
+  margin-bottom: 1.5rem;
+}
+
+.impactCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  grid-column: 1 / -1;
+}
+
+.impactCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.impactCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.impactCard h4 {
+  color: cornflowerblue;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.impactCard p {
+  color: var(--color-neutral-dark);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.donateForm {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.intro {
+  color: var(--color-neutral-dark);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.contactInfo {
+  padding: 4rem 2rem;
+  background: lightcyan;
+}
+
+.contactInfo h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 2rem;
+}
+
+.contactCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.contactCard {
+  background: floralwhite;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  border-top: 4px solid var(--color-accent);
+  transition: all 0.3s ease;
+}
+
+.contactCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.contactCard h4 {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.contactCard p {
+  color: var(--color-neutral-dark);
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.timing {
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.methodsSection {
+  padding: 4rem 2rem;
+  background: floralwhite;
+  color: black;
+}
+
+.methodsSection h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: black;
+  margin-bottom: 2rem;
+}
+
+.methodsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.method {
+  background: blue;
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.method:hover {
+  background: red;
+  transform: translateY(-6px);
+}
+
+.method h4 {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.method p {
+  color: white;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .donateGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .impactCards {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .heroSection h1 {
+    font-size: 2rem;
+  }
+
+  .donateSection,
+  .contactInfo,
+  .methodsSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .impactCards {
+    grid-template-columns: 1fr;
+  }
+
+  .contactCards,
+  .methodsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

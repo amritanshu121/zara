@@ -1,0 +1,88 @@
+.ctaSection {
+  background: lightblue;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.ctaSection h2 {
+  font-size: 2.2rem;
+  color: black;
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  font-size: 1.1rem;
+  color: black;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 0.85rem 2.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: none;
+  text-decoration: none;
+}
+
+.primaryBtn {
+ background-color: transparent;
+  color: black;
+  border: 2px solid black;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  background-color: crimson;
+  color: white;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.secondaryBtn {
+  background-color: crimson;
+  color: white;
+  border: 2px solid white;
+}
+
+.secondaryBtn:hover {
+  background-color: cyan;
+  color: black;
+}
+
+@media (max-width: 640px) {
+  .ctaSection {
+    padding: 2.5rem 1rem;
+  }
+
+  .ctaSection h2 {
+    font-size: 1.6rem;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,188 @@
+.aboutPage {
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.heroSection {
+  background: blueviolet;
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.heroSection h1 {
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.heroSection p {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.missionSection {
+  padding: 4rem 2rem;
+  background-color: floralwhite;
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.missionCard {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.missionCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.missionCard h3 {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.missionCard p {
+  color: var(--color-neutral-dark);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.uniqueSection {
+  padding: 4rem 2rem;
+}
+
+.uniqueSection h2,
+.goalsSection h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--color-primary);
+  margin-bottom: 3rem;
+}
+
+.uniquePoints {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.point {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid var(--color-accent);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.point:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.pointIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+  color: white;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.point h4 {
+  font-size: 1.1rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.point p {
+  color: var(--color-neutral-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.goalsSection {
+  padding: 4rem 2rem;
+  background-color: var(--color-neutral-bg);
+}
+
+.goalsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.goalCard {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.goalCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.goalCard h4 {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.goalCard p {
+  color: var(--color-neutral-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .heroSection h1 {
+    font-size: 2rem;
+  }
+
+  .missionSection,
+  .uniqueSection,
+  .goalsSection {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .uniqueSection h2,
+  .goalsSection h2 {
+    font-size: 1.8rem;
+  }
+
+  .missionGrid,
+  .uniquePoints,
+  .goalsGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
