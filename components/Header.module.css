@@ -89,6 +89,7 @@
 .menuToggle span {
   width: 25px;
   height: 2.5px;
+ 
   background-color: white;
   border-radius: 2px;
   transition: all 0.3s ease;
@@ -135,6 +136,8 @@
   .navLink {
     padding: 0.75rem 1.5rem;
     display: block;
+    color: black;
+    text-align: center;
     width: 100%;
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
