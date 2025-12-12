@@ -9,26 +9,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [language, setLanguage] = useState("en")
 
-  useEffect(() => {
-    // Initialize Google Translate
-    const script = document.createElement("script")
-    script.async = true
-    script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
-    document.head.appendChild(script)
-
-    // @ts-ignore
-    window.googleTranslateElementInit = () => {
-      // @ts-ignore
-      new window.google.translate.TranslateElement(
-        {
-          pageLanguage: "en",
-          includedLanguages: "en,mr",
-         
-        },
-        "google_translate_element",
-      )
-    }
-  }, [])
+  
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen)
