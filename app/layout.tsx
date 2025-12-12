@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
+
 import './globals.css'
 
 // IMPORT YOUR HEADER + FOOTER COMPONENTS
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: {
 
         <Footer />   {/* Added HERE  ✓ */}
 
-        <Analytics />
+       
       </body>
     </html>
   )
