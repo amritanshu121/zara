@@ -1,153 +1,137 @@
+/* ---------------- HEADER MAIN ---------------- */
 .header {
-  background: #d80618;
-  color: white;
-  padding: 1.5rem 0;
+  width: 100%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   position: sticky;
   top: 0;
-  z-index: 1000;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 999;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0px 20px;      /* small padding so header doesn't get too tall */
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 
+/* ---------------- LOGO ---------------- */
 .logo {
   display: flex;
   align-items: center;
-  gap: 1rem;
 }
 
-.logoText h1 {
-  font-size: 1.8rem;
-  color: black;
-  margin: 0;
-  font-weight: 800;
+.logoImg {
+  width: 260px;          /* your perfect large size */
+  height: 200px;
+  object-fit: contain;
 }
 
-.tagline {
-  font-size: 0.85rem;
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0;
-  font-weight: 500;
-}
 
+/* ---------------- NAV MENU ---------------- */
 .headerRight {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 70px;
 }
 
 .nav {
   display: flex;
-  gap: 2rem;
-  align-items: center;
+  gap: 3rem;
 }
 
 .navLink {
-  color: white;
+  font-size: 17px;
   font-weight: 500;
-  font-size: 0.95rem;
-  transition: all 0.3s ease;
-  position: relative;
+  color: #333;
+  text-decoration: none;
+  transition: 0.2s;
 }
 
-.navLink::after {
-  content: "";
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 2px;
-  background-color: var(--color-accent);
-  transition: width 0.3s ease;
+.navLink:hover {
+  color: #008f56;
 }
 
-.navLink:hover::after {
-  width: 100%;
-}
-
+/* ---------------- TRANSLATE DROPDOWN ---------------- */
 .translateContainer {
-  display: flex;
-  align-items: center;
+  margin-left: 10px;
 }
 
+/* ---------------- MENU TOGGLE (MOBILE) ---------------- */
 .menuToggle {
   display: none;
   flex-direction: column;
+  gap: 4px;
   background: none;
   border: none;
   cursor: pointer;
-  gap: 0.5rem;
 }
 
 .menuToggle span {
   width: 25px;
-  height: 2.5px;
-  background-color: white;
+  height: 3px;
+  background: #333;
   border-radius: 2px;
-  transition: all 0.3s ease;
 }
 
-.menuToggle:hover span {
-  background-color: var(--color-accent);
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+@media (max-width: 900px) {
+
+  
+/* Slight reduction on tablets */
+@media (max-width: 900px) {
+  .logoImg {
+    width: 230px;
+    margin-left: -2rem;
+  }
 }
 
-@media (max-width: 768px) {
-  .container {
-    gap: 1rem;
+/* Mobile */
+@media (max-width: 500px) {
+  .logoImg {
+    width: 230px;
   }
+}
 
-  .logoText h1 {
-    font-size: 1.3rem;
+/* Small screens */
+@media (max-width: 400px) {
+  .logoImg {
+    width: 250px;
   }
-
-  .tagline {
-    display: none;
-  }
-
-  .headerRight {
-    gap: 1rem;
-  }
+}
+ 
 
   .nav {
-    display: none;
     position: absolute;
-    top: 100%;
-    left: 0;
+    top: 70px;
     right: 0;
-    background: white;
+    background: #fff;
+    width: 100%;
+    display: flex;
     flex-direction: column;
-    gap: 0;
-    padding: 1rem 0;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    gap: 18px;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    transform: translateY(-300px);
+    opacity: 0;
+    transition: 0.3s ease-in-out;
   }
 
   .navOpen {
-    display: flex;
-  }
-
-  .navLink {
-    padding: 0.75rem 1.5rem;
-    display: block;
-    width: 100%;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-
-  .navLink::after {
-    display: none;
+    transform: translateY(0);
+    opacity: 1;
   }
 
   .menuToggle {
     display: flex;
   }
 
-  .translateContainer {
-    display: none;
+  .headerRight {
+    gap: 10px;
   }
 }
+
+/* ---------------- EXTRA SMALL DEVICES ---------------- */

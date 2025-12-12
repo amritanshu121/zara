@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import Link from "next/link"
 import styles from "./Header.module.css"
+import Image from "next/image";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -45,13 +46,16 @@ export default function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.container}>
-        <div className={styles.logo}>
-          <div className={styles.logoText}>
-            <h1>🌱 ZARA Foundation</h1>
-            <p className={styles.tagline}>Serving Humanity With Compassion</p>
-          </div>
-        </div>
-
+       <div className={styles.logo}>
+  <Image
+    src="/jhara.png"
+    alt="ZARA Foundation Logo"
+    width={55}
+    height={55}
+    className={styles.logoImg}
+    priority
+  />
+</div>
         <div className={styles.headerRight}>
           <nav className={`${styles.nav} ${isMenuOpen ? styles.navOpen : ""}`}>
             {navItems.map((item) => (

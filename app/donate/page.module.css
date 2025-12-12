@@ -168,7 +168,7 @@
 }
 
 .method {
-  background: blue;
+  background: cornflowerblue;
   padding: 2rem;
   border-radius: 12px;
   backdrop-filter: blur(10px);
@@ -178,7 +178,7 @@
 }
 
 .method:hover {
-  background: red;
+  background: coral;
   transform: translateY(-6px);
 }
 

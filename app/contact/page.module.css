@@ -88,13 +88,13 @@
 
 .faqSection {
   padding: 4rem 2rem;
-  background: lightgoldenrodyellow;
+  background: white;
 }
 
 .faqSection h2 {
   text-align: center;
   font-size: 2rem;
-  color: var(--color-primary);
+  color: black;
   margin-bottom: 2rem;
 }
 
@@ -105,22 +105,24 @@
 }
 
 .faqItem {
-  background: var(--color-neutral-bg);
+  background: cornflowerblue;
   padding: 1.5rem;
+  color: white;
   border-radius: 8px;
   border-left: 4px solid var(--color-accent);
   transition: all 0.3s ease;
 }
 
 .faqItem:hover {
-  background-color: white;
+  background-color: cyan;
+  color: black;
   transform: translateX(4px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .faqItem h4 {
   font-size: 1.1rem;
-  color: var(--color-primary);
+  color: white;
   margin-bottom: 0.75rem;
 }
 
